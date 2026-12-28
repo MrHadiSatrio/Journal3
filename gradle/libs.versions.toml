@@ -14,7 +14,7 @@ androidx-startup = { module = "androidx.startup:startup-runtime", version = "1.2
 androidx-workmanager = { module = "androidx.work:work-runtime-ktx", version = "2.9.0" }
 androidx-test-runner = { module = "androidx.test:runner", version = "1.6.2" }
 
-gms-location = { module = "com.google.android.gms:play-services-location", version = "21.3.0" }
+gms-location = { module = "com.google.android.gms:play-services-location", version = "21.4.0" }
 
 google-places = { module = "com.google.android.libraries.places:places", version = "3.5.0" }
 
